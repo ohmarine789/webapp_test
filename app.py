@@ -14,7 +14,7 @@ st.set_page_config(
 
 st.title("🚀 Streamlit 기능 공부 앱")
 
-st.write("여러가지 Streamlit 기능을 테스트해볼 수 있는 앱입니다.")
+st.write("😭여러가지 Streamlit 기능을 테스트해볼 수 있는 앱입니다.")
 
 # -------------------------
 # 사이드바
